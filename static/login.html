@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register page</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://cdn.socket.io/4.8.3/socket.io.min.js" integrity="sha384-kzavj5fiMwLKzzD1f8S7TeoVIEi7uKHvbTA3ueZkrzYq75pNQUiUi6Dy98Q3fxb0" crossorigin="anonymous"></script>
+    <script defer src="auth.js"></script>
+</head>
+<body>
+        <main>
+            <h1 class="header">RoboChat</h1>
+            <form id="form-login" class="form_register">
+                <div class="form_container">
+                    <label for="login">Login:</label>
+                    <input type="text" id="login" name="login">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                    <input type="submit" class="submitRegister" value="login">
+                </div>
+            </form>
+        </main>
+</body>
+</html>

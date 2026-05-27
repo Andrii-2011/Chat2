@@ -1,0 +1,35 @@
+{
+  "name": "chat",
+  "version": "0.0.1",
+  "description": "robocode chat",
+  "keywords": [
+    "chat",
+    "online",
+    "robocode"
+  ],
+  "homepage": "https://github.com/Andrii-2011/Chat#readme",
+  "bugs": {
+    "url": "https://github.com/Andrii-2011/Chat/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Andrii-2011/Chat.git"
+  },
+  "license": "ISC",
+  "author": "Andrii",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server"
+  },
+  "dependencies": {
+    "cookie": "^1.1.1",
+    "socket.io": "^4.8.3",
+    "@supabase/supabase-js": "^2.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
